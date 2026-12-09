@@ -2,8 +2,8 @@
 
 **Unofficial connector, not affiliated with tado.** It brings your tado°
 heating into Gladys: the thermostats and radiator valves of the V3+, V3 and V2
-generations, hot water, air conditioning, and the rooms of tado X. tado is a
-trademark of tado GmbH.
+generations, hot water, air conditioning, and the rooms of tado X.
+tado and its logo are trademarks of tado GmbH. This integration is unofficial, is not affiliated with tado and is not endorsed or sponsored by tado GmbH.
 
 ## What you get
 

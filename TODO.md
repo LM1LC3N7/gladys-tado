@@ -43,3 +43,7 @@
   comfort / eco temperatures).
 - Energy IQ (tado's monthly heating estimate) as a daily consumption.
 - Air comfort (`/airComfort`): freshness and comfort levels per zone.
+
+## Decisions
+
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = SVG of the header of https://www.tado.com/en; press page (/en/press) gives no logo rule, terms (/en/legal/terms-and-conditions) none either. Owner: tado GmbH (supplier in the terms, footer copyright). No THIRD_PARTY_NOTICES.md in this repo (not created).

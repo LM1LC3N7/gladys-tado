@@ -4,7 +4,7 @@
 **tado°** heating: thermostats and valves (V3+, V3, V2), hot water, air
 conditioning and tado X rooms, with home presence, open window detection,
 scene triggers and actions, and dashboard widgets. **Unofficial, not
-affiliated with tado.**
+affiliated with tado.** tado and its logo are trademarks of tado GmbH. This integration is unofficial, is not affiliated with tado and is not endorsed or sponsored by tado GmbH.
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 

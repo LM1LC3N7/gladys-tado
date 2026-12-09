@@ -2,8 +2,8 @@
 
 **Connecteur non officiel, sans lien avec tado.** Il amène votre chauffage
 tado° dans Gladys : les thermostats et têtes thermostatiques des générations
-V3+, V3 et V2, l'eau chaude, la climatisation, et les pièces de tado X. tado
-est une marque de tado GmbH.
+V3+, V3 et V2, l'eau chaude, la climatisation, et les pièces de tado X.
+tado et son logo sont des marques de tado GmbH. Cette intégration est non officielle, sans lien avec tado ni approuvée par tado GmbH.
 
 ## Ce que vous obtenez
 
