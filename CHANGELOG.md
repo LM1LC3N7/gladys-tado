@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-30
+
 ### Fixed
 
 - Memory growth: the date formatters are now created once and reused. A new one at every call kept native memory that
@@ -100,7 +102,8 @@ the notes of the version's GitHub Release.
 - Dashboard widgets "tado° home" and "tado° zone".
 - "Test the connection" and "Unlink the account" buttons.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-tado/compare/v0.1.5...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-tado/compare/v0.1.6...HEAD
+[0.1.6]: https://github.com/LM1LC3N7/gladys-tado/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/LM1LC3N7/gladys-tado/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-tado/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-tado/compare/v0.1.2...v0.1.3
