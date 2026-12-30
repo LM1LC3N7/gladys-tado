@@ -10,6 +10,7 @@ import { FEATURE, ids, thermostatMode } from './devices.js';
 import { T, weatherLabel } from './i18n.js';
 import { ZONE_TYPES, isActive } from './tado/model.js';
 import { THERMOSTAT_MODE } from './constants.js';
+import { dateFormatter } from './dateFormatter.js';
 
 const pick = (text, language) => (typeof text === 'string' ? text : (text[language] ?? text.en));
 
@@ -36,7 +37,7 @@ function timeOf(iso, language, timeZone) {
     return null;
   }
   try {
-    return new Intl.DateTimeFormat(language === 'fr' ? 'fr-FR' : 'en-GB', {
+    return dateFormatter(language === 'fr' ? 'fr-FR' : 'en-GB', {
       hour: '2-digit',
       minute: '2-digit',
       timeZone: timeZone || undefined,

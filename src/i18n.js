@@ -3,6 +3,8 @@
 // Every text is a { en, fr } object: Gladys picks the user's language.
 // -----------------------------------------------------------------------------
 
+import { dateFormatter } from './dateFormatter.js';
+
 export const T = {
   notLinked: {
     en: 'No tado° account linked: click "Link my tado° account" in the configuration.',
@@ -106,7 +108,7 @@ export const T = {
  */
 export function timeLabel(at, timeZone) {
   const format = (locale, zone) =>
-    new Intl.DateTimeFormat(locale, {
+    dateFormatter(locale, {
       weekday: 'short',
       hour: '2-digit',
       minute: '2-digit',
